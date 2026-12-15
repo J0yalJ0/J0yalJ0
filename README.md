@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://joyal-portfolio-three.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1100&color=A78BFA&center=true&vCenter=true&width=560&lines=Building+ML+that+catches+fraud;Forecasting+money+before+it's+spent;Multi-agent+LLM+workflows;From+notebook+to+production" alt="Typing intro"/>
+    <img src="assets/typing.svg" alt="Building ML that catches fraud · Forecasting money before it's spent · Multi-agent LLM workflows · From notebook to production"/>
   </a>
 </p>
 
