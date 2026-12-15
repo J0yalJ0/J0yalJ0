@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://joyal-portfolio-three.vercel.app">
-    <img src="assets/typing.svg" alt="Building ML that catches fraud · Forecasting money before it's spent · Multi-agent LLM workflows · From notebook to production"/>
+    <img src="https://raw.githubusercontent.com/J0yalJ0/J0yalJ0/main/assets/typing.svg" alt="Building ML that catches fraud · Forecasting money before it's spent · Multi-agent LLM workflows · From notebook to production"/>
   </a>
 </p>
 
