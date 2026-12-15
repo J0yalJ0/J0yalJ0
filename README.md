@@ -96,10 +96,6 @@ I'm a data scientist who likes the part after the notebook: shipping models behi
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=J0yalJ0&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa" alt="Top languages"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=J0yalJ0&theme=tokyonight&hide_border=true&background=0f172a&ring=7c3aed&fire=06b6d4&currStreakLabel=a78bfa" alt="Streak"/>
-</p>
-
 ## 🌱 Every commit leaves a trace
 
 <p align="center">
