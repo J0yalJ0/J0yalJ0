@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f172a,50:7c3aed,100:06b6d4&text=Joyal%20Jomon&fontColor=ffffff&fontSize=62&fontAlignY=36&desc=Data%20Scientist%20%C2%B7%20ML%20%26%20AI%20Engineer&descSize=20&descAlignY=56&animation=twinkling" alt="Joyal Jomon"/>
+  <img width="100%" src="https://raw.githubusercontent.com/J0yalJ0/J0yalJ0/main/assets/header.svg" alt="Joyal Jomon"/>
 </p>
 
 <p align="center">
@@ -121,5 +121,5 @@ I'm a data scientist who likes the part after the notebook: shipping models behi
 
 <!-- Footer -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:06b6d4,50:7c3aed,100:0f172a" alt=""/>
+  <img width="100%" src="https://raw.githubusercontent.com/J0yalJ0/J0yalJ0/main/assets/footer.svg" alt=""/>
 </p>
